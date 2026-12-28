@@ -12,8 +12,8 @@
 
 ## Overview
 
-This project submits a Telegram message campaign through the DataScrapify
-`TelegramMessageSender` API and saves the HTTP/API response as a JSON file.
+This project submits a Telegram bulk message sending with multi account  campaign through the DataScrapify
+[DataScrapify – Telegram Bulk Message Sender](https://www.datascrapify.com/product/Telegram-Bulk-Message-Sender) API and saves the HTTP/API response as a JSON file.
 
 Each request uses one `Telegram_Number`. For multiple registered accounts,
 run a separate command for each account with its own campaign name and intended
